@@ -1,4 +1,3 @@
-## Hi there 👋
 # Hi there, I'm Cintia Cabrera 👋
 
 🎯 **Aspiring Backend Developer | Technical Support Specialist | Fast Learner**
